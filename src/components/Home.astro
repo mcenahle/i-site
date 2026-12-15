@@ -3,51 +3,98 @@ import { Icon } from "astro-icon/components";
 ---
 
 <div class="container">
-  <h2>欢迎来到 <code>hi.mcenahle.page</code>！</h2>
+  <h2>
+    欢迎来到 <code>hi.mcenahle.page</code>！
+  </h2>
   <p>
-    我是一名安静的大专男生。个人爱好：计算机代码、医学知识和自己的闲暇生活。<a
-      href="/my/"><u>查看个人简介页</u> <Icon name="mdi:link" /></a
-    >
+    我是一名安静的大专男生。个人爱好：计算机代码、医学知识和自己的闲暇生活。
+    <a href="/my/">
+      <u>查看个人简介页</u> <Icon name="mdi:link" />
+    </a>
   </p>
 
-  <p>你可以在下面找到我的所有的 <code>.mcenahle.page</code> 网站：</p>
+  <p>
+    你可以在下面找到我的所有的 <code>.mcenahle.page</code> 网站：
+  </p>
 
   <ul id="myTab" class="nav nav-tabs">
     <li class="active">
-      <a href="#hi" data-toggle="tab">主页网站</a>
+      <a href="#hi" data-toggle="tab">
+        主页网站
+      </a>
     </li>
-    <li><a href="#mail" data-toggle="tab">邮箱系统</a></li>
     <li>
-      <a href="#blog" data-toggle="tab"
-        >博客网站 <span class="label label-danger"
-          ><Icon name="mdi:routes-clock" /></span
-        ></a
-      >
+      <a href="#mail" data-toggle="tab">
+        邮箱系统
+      </a>
+    </li>
+    <li>
+      <a href="#blog" data-toggle="tab">
+        博客网站{" "}
+        <span class="label label-danger">
+          <Icon name="mdi:routes-clock" />
+        </span>
+      </a>
     </li>
     <li class="dropdown">
-      <a href="#" id="myTabDrop1" class="dropdown-toggle" data-toggle="dropdown"
-        >其它杂项
+      <a
+        href="#"
+        id="myTabDrop1"
+        class="dropdown-toggle"
+        data-toggle="dropdown"
+      >
+        其它杂项
         <b class="caret"></b>
       </a>
       <ul class="dropdown-menu" role="menu" aria-labelledby="myTabDrop1">
-        <li><a href="#api" tabindex="-1" data-toggle="tab">api</a></li>
-        <li><a href="#devdocs" tabindex="-1" data-toggle="tab">devdocs</a></li>
-        <li><a href="#sponsor" tabindex="-1" data-toggle="tab">赞助页</a></li>
-        <li><a href="#charity" tabindex="-1" data-toggle="tab">公益记录</a></li>
-        <li><a href="#resources" tabindex="-1" data-toggle="tab">托管库</a></li>
-        <li><a href="#mss" tabindex="-1" data-toggle="tab">mc 生存存档</a></li>
         <li>
-          <a href="#certificates" tabindex="-1" data-toggle="tab">证书存档</a>
+          <a href="#api" tabindex="-1" data-toggle="tab">
+            api
+          </a>
         </li>
         <li>
-          <a href="#graduate" tabindex="-1" data-toggle="tab">毕业影片</a>
+          <a href="#devdocs" tabindex="-1" data-toggle="tab">
+            devdocs
+          </a>
+        </li>
+        <li>
+          <a href="#sponsor" tabindex="-1" data-toggle="tab">
+            赞助页
+          </a>
+        </li>
+        <li>
+          <a href="#charity" tabindex="-1" data-toggle="tab">
+            公益记录
+          </a>
+        </li>
+        <li>
+          <a href="#resources" tabindex="-1" data-toggle="tab">
+            托管库
+          </a>
+        </li>
+        <li>
+          <a href="#mss" tabindex="-1" data-toggle="tab">
+            mc 生存存档
+          </a>
+        </li>
+        <li>
+          <a href="#certificates" tabindex="-1" data-toggle="tab">
+            证书存档
+          </a>
+        </li>
+        <li>
+          <a href="#graduate" tabindex="-1" data-toggle="tab">
+            毕业影片
+          </a>
         </li>
       </ul>
     </li>
   </ul>
   <div id="myTabContent" class="tab-content">
     <div class="tab-pane fade in active" id="hi">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>
         个人主页网站中，主要提供了我的自我介绍，电子邮件等等信息。如有必要时，可通过该方式与我取得联系。
       </p>
@@ -56,11 +103,15 @@ import { Icon } from "astro-icon/components";
         href="https://hi.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="mail">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>
         邮箱系统用于接收 <code>hi@mcenahle.page</code> 的所有邮箱及其发件。
       </p>
@@ -69,104 +120,138 @@ import { Icon } from "astro-icon/components";
         href="https://mail.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="blog">
-      <p class="text-warning"><Icon name="mdi:stop-pause-outline" /> 现行状态：暂时存档</p>
+      <p class="text-danger">
+        <Icon name="mdi:stop-circle" /> 现行状态：停止更新
+      </p>
       <p>
-        个人主要发文平台。由于近期部分负面网络评论已对本人的情绪及日常生活造成一定影响，因此决定暂时停止博客网站的运营，并对本仓库进行存档。后续将视情况决定是否恢复运营，或永久关闭网站。<a
-          href="#"
-          data-toggle="modal"
-          data-target="#blogHistoryModal"
-          ><u>查看我的博客网站历史</u>&nbsp;
+        个人发文平台。由于近期部分负面网络评论已对本人的情绪及日常生活造成一定影响，但后期虽来自其他网站的流量正在降低，但综合考虑，决定博客网站停止更新。
+      </p>
+      <p>
+        <a href="#" data-toggle="modal" data-target="#blogHistoryModal">
+          <u>查看我的博客网站历史</u>&nbsp;
           <svg
             width="1em"
             height="1em"
             viewBox="0 0 24 24"
             data-icon="boxicons:cursor-click-filled"
-            ><symbol id="ai:boxicons:cursor-click-filled"
-              ><path
+          >
+            <symbol id="ai:boxicons:cursor-click-filled">
+              <path
                 fill="currentColor"
                 d="M9 2h2v3H9zM2 9h3v2H2zm18.37 4.93c.38-.15.63-.52.63-.92s-.24-.77-.62-.93l-12-5a.98.98 0 0 0-1.09.22c-.29.29-.37.72-.22 1.09l5 12c.16.37.52.62.92.62c.41 0 .77-.25.92-.63l1.44-3.59l4.93 4.93l1.41-1.41l-4.93-4.93l3.59-1.44ZM3.96 2.54l-.71.71l-.71.71l1.25 1.25l1.25 1.25l.71-.71l.71-.71l-1.25-1.25z"
-              ></path></symbol
-            ><use href="#ai:boxicons:cursor-click-filled"></use></svg
-          ></a
-        >。
+              ></path>
+            </symbol>
+            <use href="#ai:boxicons:cursor-click-filled"></use>
+          </svg>
+        </a>
+        。
       </p>
       <a
-        class="btn btn-primary disabled"
-        href="javascript:void(0)"
+        class="btn btn-primary"
+        href="https://blog.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="api">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>api 服务网站。</p>
       <a
         class="btn btn-primary"
         href="https://aphi.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="devdocs">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>开发文档网站。</p>
       <a
         class="btn btn-primary"
         href="https://devdocs.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="sponsor">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>提供给我赞助的通道。</p>
       <a
         class="btn btn-primary"
         href="https://sponsor.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="charity">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>记录我参与的所有公益记录。</p>
       <a
         class="btn btn-primary"
         href="https://charity.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="resources">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>我的资源库网站，URL 遵循语义化。</p>
       <p>
-        有关详细信息，请查看 <a
+        有关详细信息，请查看{" "}
+        <a
           href="https://mcenahle.dev/site-affairs-documents/2026-08/"
           target="_blank"
-          ><u>《关于建立托管库的决定（mcenahle 站务文件-2026【8】号）》</u>
-          <Icon name="mdi:open-in-new" /></a
-        >。
+        >
+          <u>《关于建立托管库的决定（mcenahle 站务文件-2026【8】号）》</u>
+          <Icon name="mdi:open-in-new" />
+        </a>
+        。
       </p>
       <a
         class="btn btn-primary"
         href="https://resources.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="mss">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p class="text-warning">
         由于性能问题和代码问题，计划进行一次重构。具体时间待定。
       </p>
@@ -176,11 +261,15 @@ import { Icon } from "astro-icon/components";
         href="https://mss.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="certificates">
-      <p class="text-success"><Icon name="mdi:check" /> 现行状态：运行中</p>
+      <p class="text-success">
+        <Icon name="mdi:check" /> 现行状态：运行中
+      </p>
       <p>记录我获得的证书。</p>
       <p class="text-warning">此网站的部分内容需要通过验证才能访问。</p>
       <a
@@ -188,22 +277,25 @@ import { Icon } from "astro-icon/components";
         href="https://certificates.mcenahle.page"
         target="_blank"
         rel="noopener noreferrer"
-        role="button">跳转 <Icon name="mdi:open-in-new" /></a
+        role="button"
       >
+        跳转 <Icon name="mdi:open-in-new" />
+      </a>
     </div>
     <div class="tab-pane fade" id="graduate">
       <p class="text-warning">
-        <Icon name="mdi:timeline-clock-outline" /> 目前该网站正在计划当中，计划10-11月启用该网页。
+        <Icon name="mdi:timeline-clock-outline" />{" "}
+        目前该网站正在计划当中，计划10-11月启用该网页。
       </p>
       <h3>相关信息说明：</h3>
       <p>2027专科毕业影片（个人）</p>
       <p>计划发布日期：2027年6月</p>
       <p>背景音乐：羽肿 - Rain After Summer（05:48）</p>
       <p>
-        <i
-          >This is a epic, several software made-by video!!!!!! Jianying,
-          premiere pro, and maybe after effects are included.</i
-        >
+        <i>
+          This is a epic, several software made-by video!!!!!! Jianying,
+          premiere pro, and maybe after effects are included.
+        </i>
       </p>
       <p>
         项目网站（暂不启用）：https://graduate.mcenahle.page，计划10-11月启用该网页。
@@ -227,14 +319,16 @@ import { Icon } from "astro-icon/components";
           type="button"
           class="close"
           data-dismiss="modal"
-          aria-hidden="true">&times;</button
+          aria-hidden="true"
         >
-        <h4 class="modal-title" id="blogHistoryLabel">梅之夏-博客网站历史</h4>
+          &times;
+        </button>
+        <h4 class="modal-title" id="blogHistoryLabel">
+          梅之夏-博客网站历史
+        </h4>
       </div>
       <div class="modal-body">
-        <table
-          class="table table-bordered table-striped table-responsive text-center"
-        >
+        <table class="table table-bordered table-striped table-responsive text-center">
           <thead>
             <tr>
               <th>博客网站代数</th>
@@ -248,16 +342,18 @@ import { Icon } from "astro-icon/components";
             <tr>
               <td>第四代（现行）</td>
               <td>Hexo</td>
-              <td>457-</td>
-              <td>2026-06-26 ~ 至今</td>
-              <td
-                ><a
+              <td>457-481（25 篇）</td>
+              <td>2026-06-26 ~ 2026-12-11（168 天）</td>
+              <td>
+                <a
                   href="https://blog.mcenahle.page/"
                   class="external-link"
                   rel="noopener noreferrer"
-                  target="_blank"><u>链接</u> <Icon name="mdi:open-in-new" /></a
-                ></td
-              >
+                  target="_blank"
+                >
+                  <u>链接</u> <Icon name="mdi:open-in-new" />
+                </a>
+              </td>
             </tr>
             <tr>
               <td>第三代</td>
@@ -282,20 +378,6 @@ import { Icon } from "astro-icon/components";
             </tr>
           </tbody>
         </table>
-        <div class="alert alert-warning" style="margin-bottom: 16px;">
-          <p>
-            由于 <code>mcenahle.cn(.org.cn)</code>&nbsp;
-            已被弃用，且静态化的思想，故之前的博客网站预览暂不可用。目前正在考虑导入之前的博客文章至现行博客网站。详见&nbsp;
-            <a
-              href="https://mcenahle.dev/posts/20261003/"
-              class="external-link"
-              rel="noopener noreferrer"
-              target="_blank"
-              ><u>https://mcenahle.dev/posts/20261003/</u>&nbsp;
-              <Icon name="mdi:open-in-new" /></a
-            >。
-          </p>
-        </div>
         <p>
           在第1~3代博客网站中，不再接受新评论，也不再继续发文。如要查看最新的博客文章，请转到&nbsp;
           <a
@@ -303,33 +385,24 @@ import { Icon } from "astro-icon/components";
             class="external-link"
             rel="noopener noreferrer"
             target="_blank"
-            ><u>现行博客网站</u> <Icon name="mdi:open-in-new" /></a
-          >。
+          >
+            <u>现行博客网站</u> <Icon name="mdi:open-in-new" />
+          </a>
+          。
         </p>
         <p>
-          2026年8月25日起，开始建设，设计自己的博客网站主题（采用
-          Astro+Bootstrap 3 框架）。完成后，大概率用于现行博客网站。<a
-            href="https://blog.mcenahle.dev"
-            class="external-link"
-            rel="noopener noreferrer"
-            target="_blank"
-            ><u>查看开发中的博客网站主题</u> <Icon name="mdi:open-in-new" /></a
-          >。
+          <b>博客网站全程：2024-03-17 ~ 2026-12-11（999 天）。</b>
         </p>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-default" data-dismiss="modal"
-          >关闭</button
-        >
-        <a
-          href="https://blog.mcenahle.page"
-          target="_blank"
-          class="btn btn-primary"
-          role="button">转到现行博客网站 <Icon name="mdi:open-in-new" /></a
-        >
+        <button type="button" class="btn btn-default" data-dismiss="modal">
+          关闭
+        </button>
       </div>
-    </div><!-- /.modal-content -->
-  </div><!-- /.modal -->
+    </div>
+    <!-- /.modal-content -->
+  </div>
+  <!-- /.modal -->
 </div>
 
 <script>
